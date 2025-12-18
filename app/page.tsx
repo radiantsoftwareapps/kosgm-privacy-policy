@@ -2,64 +2,91 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
-  );
+    <main
+      style={{
+        padding: "24px",
+        maxWidth: "900px",
+        margin: "0 auto",
+        lineHeight: "1.7",
+      }}
+    >
+      <h1>Privacy Policy</h1>
+      <p><strong>Last updated:</strong> {new Date().toDateString()}</p>
+
+      <p>
+        This Privacy Policy explains how <strong>KOSGM</strong> ("we",
+        "our", or "us") collects, uses, and protects user information when you
+        use our mobile application.
+      </p>
+
+      <h2>1. Information We Collect</h2>
+      <p>
+        We collect only the following information:
+      </p>
+      <ul>
+        <li>
+          <strong>Mobile Number</strong> – used for user authentication and
+          account identification
+        </li>
+      </ul>
+
+      <p>
+        We do not collect names, email addresses, contacts, location data, or
+        financial information.
+      </p>
+
+      <h2>2. Notifications</h2>
+      <p>
+        Our app sends notifications to provide important updates, alerts, and
+        service-related information. Notifications may be sent using your
+        device’s notification services.
+      </p>
+
+      <h2>3. How We Use Your Information</h2>
+      <ul>
+        <li>To authenticate users using mobile number</li>
+        <li>To provide core app functionality</li>
+        <li>To send important notifications related to the app</li>
+      </ul>
+
+      <h2>4. Data Sharing</h2>
+      <p>
+        We do not sell, rent, or share your mobile number with third parties.
+        Data is shared only when required to operate essential services such as
+        authentication or notifications, or when legally required.
+      </p>
+
+      <h2>5. Data Security</h2>
+      <p>
+        We take reasonable measures to protect your mobile number and related
+        data. However, no method of electronic storage or transmission is
+        completely secure.
+      </p>
+
+      <h2>6. User Control</h2>
+      <p>
+        You may request deletion of your mobile number and associated data by
+        contacting us using the email below.
+      </p>
+
+      <h2>7. Children’s Privacy</h2>
+      <p>
+        This app is not intended for children under the age of 13. We do not
+        knowingly collect personal information from children.
+      </p>
+
+      <h2>8. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any changes will be
+        posted on this page.
+      </p>
+
+      <h2>9. Contact Us</h2>
+      <p>
+        If you have any questions about this Privacy Policy, please contact us:
+      </p>
+      <p>
+        <strong>Email:</strong> radiantsoftware.apps@gmail.com
+      </p>
+    </main>);
 }
